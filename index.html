@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>landing page</title>
+    <style>
+      body {
+        text-align: center;
+        font-family: Arial, sans-serif;
+      }
+      nav {
+        background-color: aliceblue;
+        padding: 10px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <nav>
+      <ul>
+        <li><a href="index.html">home</a></li>
+        <li><a href="about.html">about</a></li>
+        <li><a href="contact.html">contact</a></li>
+      </ul>
+    </nav>
+    <h1>iteresting information about tigers and lions</h1>
+    <img src="https://i.ibb.co/5gGFHjb9/tiger.jpg" alt="tiger" />
+    <br />
+    <button onclick="tiger();">read more</button>
+    <p id="tiger-info"></p>
+    <img src="https://i.ibb.co/WWJBdnq3/lion.jpg" alt="lion" />
+    <br />
+    <button onclick="lion();">read more</button>
+    <p id="lion-info"></p>
+    <script>
+      function tiger() {
+        document.getElementById("tiger-info").innerHTML =
+          "The tiger (Panthera tigris) is the largest extant cat species and a member of the genus Panthera.";
+        document.getElementById("tiger-info").style.display = "block";
+      }
+      function lion() {
+        document.getElementById("lion-info").innerHTML =
+          "The lion (Panthera leo) is a species in the family Felidae and a member of the genus Panthera.";
+        document.getElementById("lion-info").style.display = "block";
+      }
+    </script>
+  </body>
+</html>
